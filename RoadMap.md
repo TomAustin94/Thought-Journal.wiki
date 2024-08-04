@@ -1,10 +1,13 @@
 # CBT Thought Journal: Focused Development Roadmap
 
+## Notice
+If crossed out this means the change is implemented.
+
 ## Phase 1: Data Visualization
 
-1. Basic Mood Tracking Visualization
-   - Add a simple mood scale to each journal entry
-   - Implement a line graph showing mood trends over time
+<s> 1. Basic Mood Tracking Visualization </s>
+<s>   - Add a simple mood scale to each journal entry </s>
+<s>   - Implement a line graph showing mood trends over time </s>
 
 2. Word Cloud Generation
    - Create a word cloud from frequently used terms in journal entries
